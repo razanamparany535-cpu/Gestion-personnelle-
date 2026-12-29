@@ -1,0 +1,6 @@
+{
+  "name": "CalFin",
+  "description": "Application de suivi des dépenses et revenus personnels en vue calendrier avec stockage local JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
